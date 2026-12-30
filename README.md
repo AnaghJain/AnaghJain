@@ -1,16 +1,13 @@
-## Hi there 👋
+# Anagh Jain
 
-<!--
-**AnaghJain/AnaghJain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I watch first, then build.**
 
-Here are some ideas to get you started:
+I'm a first-year co-op student at the University of Waterloo, into maths, markets and AI. I'm looking for a Summer 2027 internship in software, AI, data or quant. I speak English and Hindi.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Project
+
+**[USD/CAD study](https://github.com/AnaghJain/usdcad-study):** do oil and US interest rates help predict tomorrow's USD/CAD move? Tested on 2013-2026, no model beat guessing "no change". Code and write-up drafted with AI (Claude).
+
+### Contact
+
+[anagh.jain@uwaterloo.ca](mailto:anagh.jain@uwaterloo.ca) · [LinkedIn](https://www.linkedin.com/in/anagh-jain-335213300)
