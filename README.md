@@ -10,4 +10,4 @@ I'm a first-year co-op student at the University of Waterloo, into maths, market
 
 ### Contact
 
-[anagh.jain@uwaterloo.ca](mailto:anagh.jain@uwaterloo.ca) · [LinkedIn](https://www.linkedin.com/in/anagh-jain-335213300)
+[Website and resume](https://anaghjain.github.io) · [anagh.jain@uwaterloo.ca](mailto:anagh.jain@uwaterloo.ca) · [LinkedIn](https://www.linkedin.com/in/anagh-jain-335213300)
