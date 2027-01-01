@@ -2,7 +2,7 @@
 
 **I watch first, then build.**
 
-I'm a first-year Mathematical Physics co-op student at the University of Waterloo (graduating 2031), into maths, markets and AI. I'm looking for a Summer 2027 internship in software, AI, data or quant. I speak English and Hindi.
+I'm a first-year co-op student at the University of Waterloo (graduating 2031), into maths, markets and AI. I'm looking for a Summer 2027 internship in software, AI, data or quant. I speak English and Hindi.
 
 ### Project
 
